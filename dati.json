@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "versione": "2026-11-23T22:49:15Z",
+  "versione": "2026-12-01T00:12:49Z",
   "operatori": {
     "TI": {
       "file": "treni-TI.json",
-      "validoDal": "2026-11-21",
-      "validoAl": "2027-12-11",
-      "sha256": "8d23078d9561117ac509a640b44a788c19afbaab66d58335304ea17cf09c9a76",
-      "corse": 2552,
-      "tipico": 909,
-      "versioneFonte": "2026-11-20T10:13:15Z",
+      "validoDal": "2026-11-28",
+      "validoAl": "2027-06-12",
+      "sha256": "0680871a77e283dd381174c55e4e05d09a8028795919ecef3d0bfc3bdc65af6a",
+      "corse": 2408,
+      "tipico": 899,
+      "versioneFonte": "2026-11-30T09:23:53Z",
       "doppie": 5,
       "asset": [
         "1080596"
