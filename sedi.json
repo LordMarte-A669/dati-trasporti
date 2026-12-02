@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generato": "2026-11-23",
+  "generato": "2026-12-02",
   "edifici": [
     {
       "codice": "E001",
@@ -92,6 +92,13 @@
       "nome": "Campus di Economia",
       "lat": 41.0945753,
       "lon": 16.8521822
+    },
+    {
+      "codice": "E017",
+      "ateneo": "uniba",
+      "nome": "Policlinico Istituto di Anatomia e Istologia",
+      "lat": 41.1095438,
+      "lon": 16.8577781
     },
     {
       "codice": "E018",
@@ -255,6 +262,13 @@
       "lon": 16.8716639
     },
     {
+      "codice": "ED_01",
+      "ateneo": "poliba",
+      "nome": "Corpo a Z",
+      "lat": 41.1085378,
+      "lon": 16.8781075
+    },
+    {
       "codice": "ED_02",
       "ateneo": "poliba",
       "nome": "Grandi aule",
@@ -296,2086 +310,2212 @@
       "a": "fal:S02110",
       "min": 32,
       "m": 2407,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E001",
       "a": "fnb:S01110",
       "min": 27,
       "m": 2024,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E001",
       "a": "fse:S13092",
       "min": 22,
       "m": 1649,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E001",
       "a": "fse:S13201",
       "min": 25,
       "m": 1910,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E001",
       "a": "rfi:S11119",
       "min": 26,
       "m": 1964,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E001",
       "a": "rfi:S11121",
       "min": 26,
       "m": 1909,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E001",
       "a": "rfi:S11125",
       "min": 29,
       "m": 2144,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E002",
       "a": "fal:S02110",
       "min": 33,
       "m": 2487,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E002",
       "a": "fnb:S01110",
       "min": 28,
       "m": 2103,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E002",
       "a": "fse:S13092",
       "min": 20,
       "m": 1537,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E002",
       "a": "fse:S13201",
       "min": 27,
       "m": 1989,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E002",
       "a": "rfi:S11119",
       "min": 27,
       "m": 2043,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E002",
       "a": "rfi:S11121",
       "min": 25,
       "m": 1855,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E002",
       "a": "rfi:S11125",
       "min": 28,
       "m": 2090,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E003",
       "a": "fal:S02110",
       "min": 30,
       "m": 2220,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E003",
       "a": "fnb:S01110",
       "min": 24,
       "m": 1837,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E003",
       "a": "fnb:S01115",
       "min": 33,
       "m": 2477,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E003",
       "a": "fse:S13092",
       "min": 19,
       "m": 1462,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E003",
       "a": "fse:S13201",
       "min": 23,
       "m": 1722,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E003",
       "a": "rfi:S11119",
       "min": 24,
       "m": 1777,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E003",
       "a": "rfi:S11121",
       "min": 26,
       "m": 1936,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E003",
       "a": "rfi:S11125",
       "min": 32,
       "m": 2417,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E004",
       "a": "fal:S02110",
       "min": 35,
       "m": 2592,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E004",
       "a": "fnb:S01110",
       "min": 29,
       "m": 2208,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E004",
       "a": "fse:S13092",
       "min": 24,
       "m": 1833,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E004",
       "a": "fse:S13201",
       "min": 28,
       "m": 2094,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E004",
       "a": "rfi:S11119",
       "min": 29,
       "m": 2148,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E004",
       "a": "rfi:S11121",
       "min": 27,
       "m": 2047,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E004",
       "a": "rfi:S11125",
       "min": 31,
       "m": 2282,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E005",
       "a": "fal:S02110",
       "min": 33,
       "m": 2469,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E005",
       "a": "fnb:S01110",
       "min": 28,
       "m": 2086,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E005",
       "a": "fse:S13092",
       "min": 23,
       "m": 1711,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E005",
       "a": "fse:S13201",
       "min": 26,
       "m": 1971,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E005",
       "a": "rfi:S11119",
       "min": 27,
       "m": 2026,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E005",
       "a": "rfi:S11121",
       "min": 26,
       "m": 1925,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E005",
       "a": "rfi:S11125",
       "min": 29,
       "m": 2159,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E006",
       "a": "fal:S02110",
       "min": 33,
       "m": 2471,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E006",
       "a": "fnb:S01110",
       "min": 28,
       "m": 2087,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E006",
       "a": "fse:S13092",
       "min": 23,
       "m": 1712,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E006",
       "a": "fse:S13201",
       "min": 26,
       "m": 1973,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E006",
       "a": "rfi:S11119",
       "min": 27,
       "m": 2027,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E006",
       "a": "rfi:S11121",
       "min": 26,
       "m": 1913,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E006",
       "a": "rfi:S11125",
       "min": 29,
       "m": 2147,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E007",
       "a": "fal:S02110",
       "min": 34,
       "m": 2581,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E007",
       "a": "fnb:S01110",
       "min": 29,
       "m": 2197,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E007",
       "a": "fse:S13092",
       "min": 22,
       "m": 1684,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E007",
       "a": "fse:S13201",
       "min": 28,
       "m": 2083,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E007",
       "a": "rfi:S11119",
       "min": 28,
       "m": 2137,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E007",
       "a": "rfi:S11121",
       "min": 27,
       "m": 2002,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E007",
       "a": "rfi:S11125",
       "min": 30,
       "m": 2237,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E008",
       "a": "fal:S02110",
       "min": 30,
       "m": 2240,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E008",
       "a": "fnb:S01110",
       "min": 25,
       "m": 1856,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E008",
       "a": "fnb:S01115",
       "min": 33,
       "m": 2497,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E008",
       "a": "fse:S13092",
       "min": 20,
       "m": 1481,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E008",
       "a": "fse:S13201",
       "min": 23,
       "m": 1742,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E008",
       "a": "rfi:S11119",
       "min": 24,
       "m": 1796,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E008",
       "a": "rfi:S11121",
       "min": 26,
       "m": 1956,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E008",
       "a": "rfi:S11125",
       "min": 32,
       "m": 2398,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E009",
       "a": "fal:S02110",
       "min": 30,
       "m": 2244,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E009",
       "a": "fnb:S01110",
       "min": 25,
       "m": 1861,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E009",
       "a": "fnb:S01115",
       "min": 33,
       "m": 2501,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E009",
       "a": "fse:S13092",
       "min": 20,
       "m": 1486,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E009",
       "a": "fse:S13201",
       "min": 23,
       "m": 1746,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E009",
       "a": "rfi:S11119",
       "min": 24,
       "m": 1801,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E009",
       "a": "rfi:S11121",
       "min": 26,
       "m": 1960,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E009",
       "a": "rfi:S11125",
       "min": 32,
       "m": 2369,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E010",
       "a": "fal:S02110",
       "min": 31,
       "m": 2333,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E010",
       "a": "fnb:S01110",
       "min": 26,
       "m": 1950,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E010",
       "a": "fnb:S01115",
       "min": 35,
       "m": 2591,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E010",
       "a": "fse:S13092",
       "min": 21,
       "m": 1575,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E010",
       "a": "fse:S13201",
       "min": 24,
       "m": 1836,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E010",
       "a": "rfi:S11119",
       "min": 25,
       "m": 1890,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E010",
       "a": "rfi:S11121",
       "min": 27,
       "m": 2050,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E010",
       "a": "rfi:S11125",
       "min": 31,
       "m": 2332,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E011",
       "a": "fal:S02110",
       "min": 29,
       "m": 2193,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E011",
       "a": "fnb:S01110",
       "min": 24,
       "m": 1809,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E011",
       "a": "fnb:S01115",
       "min": 33,
       "m": 2450,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E011",
       "a": "fse:S13092",
       "min": 19,
       "m": 1434,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E011",
       "a": "fse:S13201",
       "min": 23,
       "m": 1695,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E011",
       "a": "rfi:S11119",
       "min": 23,
       "m": 1749,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E011",
       "a": "rfi:S11121",
       "min": 25,
       "m": 1909,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E011",
       "a": "rfi:S11125",
       "min": 32,
       "m": 2429,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E012",
       "a": "fal:S02110",
       "min": 33,
       "m": 2440,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E012",
       "a": "fnb:S01110",
       "min": 27,
       "m": 2056,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E012",
       "a": "fse:S13092",
       "min": 26,
       "m": 1970,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E012",
       "a": "fse:S13201",
       "min": 26,
       "m": 1942,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E012",
       "a": "rfi:S11119",
       "min": 27,
       "m": 1996,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E012",
       "a": "rfi:S11121",
       "min": 33,
       "m": 2445,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E012",
       "a": "rfi:S11125",
       "min": 33,
       "m": 2446,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E013",
       "a": "fal:S02112",
       "min": 30,
       "m": 2197,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "E017",
+      "a": "fal:S02110",
+      "min": 28,
+      "m": 2123,
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "E017",
+      "a": "fal:S02111",
+      "min": 25,
+      "m": 1842,
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "E017",
+      "a": "fal:S02112",
+      "min": 15,
+      "m": 1069,
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "E017",
+      "a": "fnb:S01110",
+      "min": 24,
+      "m": 1781,
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "E017",
+      "a": "fnb:S01115",
+      "min": 19,
+      "m": 1387,
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "E017",
+      "a": "fnb:S01120",
+      "min": 27,
+      "m": 2012,
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "E017",
+      "a": "fnb:S01125",
+      "min": 35,
+      "m": 2592,
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "E017",
+      "a": "fse:S13092",
+      "min": 35,
+      "m": 2596,
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "E017",
+      "a": "fse:S13201",
+      "min": 23,
+      "m": 1751,
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "E017",
+      "a": "rfi:S11119",
+      "min": 24,
+      "m": 1806,
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E018",
       "a": "fal:S02110",
       "min": 26,
       "m": 1970,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E018",
       "a": "fal:S02111",
       "min": 29,
       "m": 2138,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E018",
       "a": "fal:S02112",
       "min": 19,
       "m": 1365,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E018",
       "a": "fnb:S01110",
       "min": 22,
       "m": 1627,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E018",
       "a": "fnb:S01115",
       "min": 17,
       "m": 1233,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E018",
       "a": "fnb:S01120",
       "min": 33,
       "m": 2451,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E018",
       "a": "fse:S13092",
       "min": 33,
       "m": 2443,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E018",
       "a": "fse:S13201",
       "min": 21,
       "m": 1598,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E018",
       "a": "rfi:S11119",
       "min": 22,
       "m": 1652,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E019",
       "a": "fal:S02110",
       "min": 25,
       "m": 1852,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E019",
       "a": "fal:S02111",
       "min": 27,
       "m": 2003,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E019",
       "a": "fal:S02112",
       "min": 17,
       "m": 1230,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E019",
       "a": "fnb:S01110",
       "min": 20,
       "m": 1510,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E019",
       "a": "fnb:S01115",
       "min": 15,
       "m": 1116,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E019",
       "a": "fnb:S01120",
       "min": 31,
       "m": 2334,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E019",
       "a": "fse:S13092",
       "min": 31,
       "m": 2325,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E019",
       "a": "fse:S13201",
       "min": 20,
       "m": 1480,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E019",
       "a": "rfi:S11119",
       "min": 21,
       "m": 1535,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E020",
       "a": "fal:S02110",
       "min": 25,
       "m": 1863,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E020",
       "a": "fal:S02111",
       "min": 33,
       "m": 2447,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E020",
       "a": "fal:S02112",
       "min": 23,
       "m": 1653,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E020",
       "a": "fnb:S01110",
       "min": 20,
       "m": 1521,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E020",
       "a": "fnb:S01115",
       "min": 15,
       "m": 1127,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E020",
       "a": "fnb:S01120",
       "min": 31,
       "m": 2345,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E020",
       "a": "fse:S13092",
       "min": 31,
       "m": 2336,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E020",
       "a": "fse:S13201",
       "min": 20,
       "m": 1491,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E020",
       "a": "rfi:S11119",
       "min": 21,
       "m": 1546,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E022",
       "a": "fal:S02110",
       "min": 27,
       "m": 1992,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E022",
       "a": "fal:S02111",
       "min": 34,
       "m": 2576,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E022",
       "a": "fal:S02112",
       "min": 24,
       "m": 1782,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E022",
       "a": "fnb:S01110",
       "min": 22,
       "m": 1650,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E022",
       "a": "fnb:S01115",
       "min": 17,
       "m": 1256,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E022",
       "a": "fnb:S01120",
       "min": 33,
       "m": 2474,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E022",
       "a": "fse:S13092",
       "min": 33,
       "m": 2465,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E022",
       "a": "fse:S13201",
       "min": 22,
       "m": 1620,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E022",
       "a": "rfi:S11119",
       "min": 22,
       "m": 1675,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E024",
       "a": "fal:S02110",
       "min": 12,
       "m": 870,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E024",
       "a": "fal:S02111",
       "min": 33,
       "m": 2508,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E024",
       "a": "fal:S02112",
       "min": 32,
       "m": 2350,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E024",
       "a": "fnb:S01110",
       "min": 6,
       "m": 470,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E024",
       "a": "fnb:S01115",
       "min": 10,
       "m": 761,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E024",
       "a": "fnb:S01120",
       "min": 22,
       "m": 1684,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E024",
       "a": "fnb:S01125",
       "min": 28,
       "m": 2123,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E024",
       "a": "fse:S13092",
       "min": 21,
       "m": 1578,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E024",
       "a": "fse:S13201",
       "min": 10,
       "m": 729,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E024",
       "a": "rfi:S11119",
       "min": 8,
       "m": 624,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E024",
       "a": "rfi:S11121",
       "min": 30,
       "m": 2228,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E025",
       "a": "fal:S02110",
       "min": 9,
       "m": 695,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E025",
       "a": "fal:S02111",
       "min": 31,
       "m": 2321,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E025",
       "a": "fal:S02112",
       "min": 29,
       "m": 2162,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E025",
       "a": "fnb:S01110",
       "min": 4,
       "m": 324,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E025",
       "a": "fnb:S01115",
       "min": 8,
       "m": 574,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E025",
       "a": "fnb:S01120",
       "min": 20,
       "m": 1528,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E025",
       "a": "fnb:S01125",
       "min": 28,
       "m": 2115,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E025",
       "a": "fse:S13092",
       "min": 19,
       "m": 1448,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E025",
       "a": "fse:S13201",
       "min": 8,
       "m": 583,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E025",
       "a": "rfi:S11119",
       "min": 6,
       "m": 479,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E025",
       "a": "rfi:S11121",
       "min": 28,
       "m": 2108,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E026",
       "a": "fal:S02110",
       "min": 8,
       "m": 616,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E026",
       "a": "fal:S02111",
       "min": 29,
       "m": 2176,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E026",
       "a": "fal:S02112",
       "min": 27,
       "m": 2018,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E026",
       "a": "fnb:S01110",
       "min": 3,
       "m": 245,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E026",
       "a": "fnb:S01115",
       "min": 6,
       "m": 429,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E026",
       "a": "fnb:S01120",
       "min": 22,
       "m": 1619,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E026",
       "a": "fnb:S01125",
       "min": 29,
       "m": 2202,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E026",
       "a": "fse:S13092",
       "min": 18,
       "m": 1372,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E026",
       "a": "fse:S13201",
       "min": 7,
       "m": 504,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E026",
       "a": "rfi:S11119",
       "min": 5,
       "m": 399,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E026",
       "a": "rfi:S11121",
       "min": 25,
       "m": 1846,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E032",
       "a": "rfi:S11465",
       "min": 21,
       "m": 1537,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E034",
       "a": "fal:S02110",
       "min": 9,
       "m": 661,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E034",
       "a": "fal:S02111",
       "min": 35,
       "m": 2590,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E034",
       "a": "fal:S02112",
       "min": 33,
       "m": 2431,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E034",
       "a": "fnb:S01110",
       "min": 3,
       "m": 261,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E034",
       "a": "fnb:S01115",
       "min": 11,
       "m": 842,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E034",
       "a": "fnb:S01120",
       "min": 24,
       "m": 1805,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E034",
       "a": "fnb:S01125",
       "min": 30,
       "m": 2217,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E034",
       "a": "fse:S13092",
       "min": 18,
       "m": 1357,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E034",
       "a": "fse:S13201",
       "min": 7,
       "m": 520,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E034",
       "a": "rfi:S11119",
       "min": 6,
       "m": 416,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E034",
       "a": "rfi:S11121",
       "min": 27,
-      "m": 1999,
-      "fonte": "fossgis-20261123"
+      "m": 2004,
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E035",
       "a": "fal:S02110",
       "min": 12,
       "m": 903,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E035",
       "a": "fal:S02111",
       "min": 31,
       "m": 2337,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E035",
       "a": "fal:S02112",
       "min": 30,
       "m": 2179,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E035",
       "a": "fnb:S01110",
       "min": 7,
       "m": 503,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E035",
       "a": "fnb:S01115",
       "min": 8,
       "m": 590,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E035",
       "a": "fnb:S01120",
       "min": 20,
       "m": 1513,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E035",
       "a": "fnb:S01125",
       "min": 26,
       "m": 1952,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E035",
       "a": "fse:S13092",
       "min": 22,
       "m": 1611,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E035",
       "a": "fse:S13201",
       "min": 10,
       "m": 762,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E035",
       "a": "rfi:S11119",
       "min": 9,
       "m": 658,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E035",
       "a": "rfi:S11121",
       "min": 30,
       "m": 2262,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E037",
       "a": "fal:S02110",
       "min": 27,
       "m": 2055,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E037",
       "a": "fal:S02111",
       "min": 33,
       "m": 2466,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E037",
       "a": "fal:S02112",
       "min": 23,
       "m": 1692,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E037",
       "a": "fnb:S01110",
       "min": 23,
       "m": 1712,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E037",
       "a": "fnb:S01115",
       "min": 18,
       "m": 1318,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E037",
       "a": "fnb:S01120",
       "min": 34,
       "m": 2536,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E037",
       "a": "fse:S13092",
       "min": 34,
       "m": 2528,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E037",
       "a": "fse:S13201",
       "min": 23,
       "m": 1683,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E037",
       "a": "rfi:S11119",
       "min": 23,
       "m": 1737,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E038",
       "a": "fal:S02110",
       "min": 29,
       "m": 2168,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E038",
       "a": "fal:S02111",
       "min": 27,
       "m": 1996,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E038",
       "a": "fal:S02112",
       "min": 17,
       "m": 1223,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E038",
       "a": "fnb:S01110",
       "min": 24,
       "m": 1825,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E038",
       "a": "fnb:S01115",
       "min": 19,
       "m": 1431,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E038",
       "a": "fnb:S01120",
       "min": 35,
       "m": 2649,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E038",
       "a": "fse:S13092",
       "min": 35,
       "m": 2641,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E038",
       "a": "fse:S13201",
       "min": 24,
       "m": 1796,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E038",
       "a": "rfi:S11119",
       "min": 25,
       "m": 1850,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E039",
       "a": "fal:S02110",
       "min": 28,
       "m": 2082,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E039",
       "a": "fal:S02111",
       "min": 33,
       "m": 2493,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E039",
       "a": "fal:S02112",
       "min": 23,
       "m": 1720,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E039",
       "a": "fnb:S01110",
       "min": 23,
       "m": 1739,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E039",
       "a": "fnb:S01115",
       "min": 18,
-      "m": 1346,
-      "fonte": "fossgis-20261123"
+      "m": 1345,
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E039",
       "a": "fnb:S01120",
       "min": 34,
       "m": 2564,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E039",
       "a": "fse:S13092",
       "min": 34,
       "m": 2555,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E039",
       "a": "fse:S13201",
       "min": 23,
       "m": 1710,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E039",
       "a": "rfi:S11119",
       "min": 24,
       "m": 1764,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E041",
       "a": "fal:S02110",
       "min": 26,
       "m": 1915,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E041",
       "a": "fal:S02111",
       "min": 33,
       "m": 2498,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E041",
       "a": "fal:S02112",
       "min": 23,
       "m": 1705,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E041",
       "a": "fnb:S01110",
       "min": 21,
       "m": 1572,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E041",
       "a": "fnb:S01115",
       "min": 16,
       "m": 1178,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E041",
       "a": "fnb:S01120",
       "min": 32,
       "m": 2397,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E041",
       "a": "fse:S13092",
       "min": 32,
       "m": 2388,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E041",
       "a": "fse:S13201",
       "min": 21,
       "m": 1543,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E041",
       "a": "rfi:S11119",
       "min": 21,
       "m": 1597,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E043",
       "a": "fal:S02110",
       "min": 29,
       "m": 2203,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E043",
       "a": "fal:S02111",
       "min": 31,
       "m": 2291,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E043",
       "a": "fal:S02112",
       "min": 21,
       "m": 1518,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E043",
       "a": "fnb:S01110",
       "min": 25,
-      "m": 1861,
-      "fonte": "fossgis-20261123"
+      "m": 1860,
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E043",
       "a": "fnb:S01115",
       "min": 20,
       "m": 1467,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E043",
       "a": "fse:S13201",
       "min": 24,
       "m": 1831,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E043",
       "a": "rfi:S11119",
       "min": 25,
       "m": 1886,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E044",
       "a": "fal:S02110",
       "min": 7,
       "m": 558,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E044",
       "a": "fal:S02111",
       "min": 30,
       "m": 2254,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E044",
       "a": "fal:S02112",
       "min": 28,
       "m": 2096,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E044",
       "a": "fnb:S01110",
       "min": 2,
       "m": 187,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E044",
       "a": "fnb:S01115",
       "min": 7,
       "m": 507,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E044",
       "a": "fnb:S01120",
       "min": 22,
       "m": 1669,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E044",
       "a": "fnb:S01125",
       "min": 30,
       "m": 2256,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E044",
       "a": "fse:S13092",
       "min": 18,
       "m": 1314,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E044",
       "a": "fse:S13201",
       "min": 6,
       "m": 445,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E044",
       "a": "rfi:S11119",
       "min": 5,
       "m": 341,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E044",
       "a": "rfi:S11121",
       "min": 24,
       "m": 1788,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E046",
       "a": "fal:S02110",
       "min": 34,
       "m": 2566,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E046",
       "a": "fnb:S01110",
       "min": 29,
       "m": 2183,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E046",
       "a": "fse:S13092",
       "min": 22,
       "m": 1669,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E046",
       "a": "fse:S13201",
       "min": 28,
       "m": 2069,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E046",
       "a": "rfi:S11119",
       "min": 28,
       "m": 2123,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E046",
       "a": "rfi:S11121",
       "min": 27,
       "m": 1988,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E046",
       "a": "rfi:S11125",
       "min": 30,
       "m": 2223,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E047",
       "a": "fal:S02110",
       "min": 27,
       "m": 2017,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E047",
       "a": "fnb:S01110",
       "min": 22,
       "m": 1634,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E047",
       "a": "fnb:S01115",
       "min": 30,
       "m": 2275,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E047",
       "a": "fse:S13092",
       "min": 16,
       "m": 1168,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E047",
       "a": "fse:S13201",
       "min": 20,
       "m": 1520,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E047",
       "a": "rfi:S11119",
       "min": 21,
       "m": 1574,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E047",
       "a": "rfi:S11121",
       "min": 22,
       "m": 1642,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E047",
       "a": "rfi:S11125",
       "min": 35,
       "m": 2633,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E048",
       "a": "fal:S02110",
       "min": 11,
       "m": 856,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E048",
       "a": "fal:S02111",
       "min": 34,
       "m": 2558,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E048",
       "a": "fal:S02112",
       "min": 33,
       "m": 2400,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E048",
       "a": "fnb:S01110",
       "min": 6,
       "m": 472,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E048",
       "a": "fnb:S01115",
       "min": 15,
       "m": 1113,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E048",
       "a": "fnb:S01120",
       "min": 31,
       "m": 2303,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E048",
       "a": "fse:S13092",
       "min": 14,
       "m": 1011,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E048",
       "a": "fse:S13201",
       "min": 5,
       "m": 358,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E048",
       "a": "rfi:S11119",
       "min": 5,
       "m": 412,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E048",
       "a": "rfi:S11121",
       "min": 20,
       "m": 1486,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "E048",
       "a": "rfi:S11125",
       "min": 35,
       "m": 2647,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "ED_01",
+      "a": "fal:S02110",
+      "min": 27,
+      "m": 2047,
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "ED_01",
+      "a": "fnb:S01110",
+      "min": 22,
+      "m": 1663,
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "ED_01",
+      "a": "fnb:S01115",
+      "min": 31,
+      "m": 2304,
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "ED_01",
+      "a": "fse:S13092",
+      "min": 21,
+      "m": 1577,
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "ED_01",
+      "a": "fse:S13201",
+      "min": 21,
+      "m": 1549,
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "ED_01",
+      "a": "rfi:S11119",
+      "min": 21,
+      "m": 1603,
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "ED_01",
+      "a": "rfi:S11121",
+      "min": 27,
+      "m": 2052,
+      "fonte": "fossgis-20261202"
+    },
+    {
+      "da": "ED_01",
+      "a": "rfi:S11125",
+      "min": 35,
+      "m": 2610,
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_02",
       "a": "fal:S02110",
       "min": 31,
       "m": 2349,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_02",
       "a": "fnb:S01110",
       "min": 26,
       "m": 1966,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_02",
       "a": "fnb:S01115",
       "min": 35,
       "m": 2607,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_02",
       "a": "fse:S13092",
       "min": 22,
       "m": 1646,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_02",
       "a": "fse:S13201",
       "min": 25,
       "m": 1852,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_02",
       "a": "rfi:S11119",
       "min": 25,
       "m": 1906,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_02",
       "a": "rfi:S11121",
       "min": 28,
       "m": 2121,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_02",
       "a": "rfi:S11125",
       "min": 34,
       "m": 2576,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_03",
       "a": "fal:S02110",
       "min": 31,
       "m": 2314,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_03",
       "a": "fnb:S01110",
       "min": 26,
       "m": 1931,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_03",
       "a": "fnb:S01115",
       "min": 34,
       "m": 2572,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_03",
       "a": "fse:S13092",
       "min": 21,
       "m": 1610,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_03",
       "a": "fse:S13201",
       "min": 24,
       "m": 1817,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_03",
       "a": "rfi:S11119",
       "min": 25,
       "m": 1871,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_03",
       "a": "rfi:S11121",
       "min": 28,
       "m": 2085,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_03",
       "a": "rfi:S11125",
       "min": 34,
       "m": 2540,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_04",
       "a": "fal:S02110",
       "min": 28,
       "m": 2079,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_04",
       "a": "fnb:S01110",
       "min": 23,
       "m": 1695,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_04",
       "a": "fnb:S01115",
       "min": 31,
       "m": 2336,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_04",
       "a": "fse:S13092",
       "min": 19,
       "m": 1407,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_04",
       "a": "fse:S13201",
       "min": 21,
       "m": 1581,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_04",
       "a": "rfi:S11119",
       "min": 22,
       "m": 1635,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_04",
       "a": "rfi:S11121",
       "min": 25,
       "m": 1881,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_04",
       "a": "rfi:S11125",
       "min": 34,
       "m": 2524,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_06",
       "a": "fal:S02110",
       "min": 28,
       "m": 2085,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_06",
       "a": "fnb:S01110",
       "min": 23,
       "m": 1702,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_06",
       "a": "fnb:S01115",
       "min": 31,
       "m": 2342,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_06",
       "a": "fse:S13092",
       "min": 19,
       "m": 1432,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_06",
       "a": "fse:S13201",
       "min": 21,
       "m": 1587,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_06",
       "a": "rfi:S11119",
       "min": 22,
       "m": 1642,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_06",
       "a": "rfi:S11121",
       "min": 25,
       "m": 1907,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_06",
       "a": "rfi:S11125",
       "min": 35,
       "m": 2586,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_08",
       "a": "fse:S13092",
       "min": 32,
       "m": 2381,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_08",
       "a": "rfi:S11004",
       "min": 34,
       "m": 2555,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_08",
       "a": "rfi:S11121",
       "min": 22,
       "m": 1673,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     },
     {
       "da": "ED_08",
       "a": "rfi:S11125",
       "min": 9,
       "m": 682,
-      "fonte": "fossgis-20261123"
+      "fonte": "fossgis-20261202"
     }
   ],
   "fraSedi": [
@@ -2447,6 +2587,12 @@
     },
     {
       "da": "E001",
+      "a": "E017",
+      "min": 32,
+      "m": 2387
+    },
+    {
+      "da": "E001",
       "a": "E018",
       "min": 33,
       "m": 2447
@@ -2467,7 +2613,7 @@
       "da": "E001",
       "a": "E022",
       "min": 35,
-      "m": 2595
+      "m": 2594
     },
     {
       "da": "E001",
@@ -2540,6 +2686,12 @@
       "a": "E048",
       "min": 22,
       "m": 1630
+    },
+    {
+      "da": "E001",
+      "a": "ED_01",
+      "min": 6,
+      "m": 467
     },
     {
       "da": "E001",
@@ -2633,6 +2785,12 @@
     },
     {
       "da": "E002",
+      "a": "E017",
+      "min": 34,
+      "m": 2553
+    },
+    {
+      "da": "E002",
       "a": "E018",
       "min": 35,
       "m": 2613
@@ -2702,6 +2860,12 @@
       "a": "E048",
       "min": 23,
       "m": 1709
+    },
+    {
+      "da": "E002",
+      "a": "ED_01",
+      "min": 8,
+      "m": 633
     },
     {
       "da": "E002",
@@ -2786,6 +2950,12 @@
       "a": "E012",
       "min": 12,
       "m": 871
+    },
+    {
+      "da": "E003",
+      "a": "E017",
+      "min": 33,
+      "m": 2498
     },
     {
       "da": "E003",
@@ -2897,6 +3067,12 @@
     },
     {
       "da": "E003",
+      "a": "ED_01",
+      "min": 8,
+      "m": 581
+    },
+    {
+      "da": "E003",
       "a": "ED_02",
       "min": 5,
       "m": 404
@@ -2975,6 +3151,12 @@
     },
     {
       "da": "E004",
+      "a": "E017",
+      "min": 35,
+      "m": 2658
+    },
+    {
+      "da": "E004",
       "a": "E019",
       "min": 35,
       "m": 2601
@@ -3026,6 +3208,12 @@
       "a": "E048",
       "min": 24,
       "m": 1814
+    },
+    {
+      "da": "E004",
+      "a": "ED_01",
+      "min": 10,
+      "m": 738
     },
     {
       "da": "E004",
@@ -3101,6 +3289,12 @@
     },
     {
       "da": "E005",
+      "a": "E017",
+      "min": 34,
+      "m": 2535
+    },
+    {
+      "da": "E005",
       "a": "E018",
       "min": 35,
       "m": 2596
@@ -3173,6 +3367,12 @@
     },
     {
       "da": "E005",
+      "a": "ED_01",
+      "min": 8,
+      "m": 615
+    },
+    {
+      "da": "E005",
       "a": "ED_02",
       "min": 7,
       "m": 494
@@ -3236,6 +3436,12 @@
       "a": "E012",
       "min": 11,
       "m": 833
+    },
+    {
+      "da": "E006",
+      "a": "E017",
+      "min": 33,
+      "m": 2460
     },
     {
       "da": "E006",
@@ -3323,6 +3529,12 @@
     },
     {
       "da": "E006",
+      "a": "ED_01",
+      "min": 7,
+      "m": 540
+    },
+    {
+      "da": "E006",
       "a": "ED_02",
       "min": 7,
       "m": 496
@@ -3380,6 +3592,12 @@
       "a": "E012",
       "min": 13,
       "m": 933
+    },
+    {
+      "da": "E007",
+      "a": "E017",
+      "min": 34,
+      "m": 2560
     },
     {
       "da": "E007",
@@ -3449,6 +3667,12 @@
     },
     {
       "da": "E007",
+      "a": "ED_01",
+      "min": 9,
+      "m": 640
+    },
+    {
+      "da": "E007",
       "a": "ED_02",
       "min": 8,
       "m": 606
@@ -3503,6 +3727,12 @@
     },
     {
       "da": "E008",
+      "a": "E017",
+      "min": 33,
+      "m": 2493
+    },
+    {
+      "da": "E008",
       "a": "E018",
       "min": 32,
       "m": 2420
@@ -3523,7 +3753,7 @@
       "da": "E008",
       "a": "E022",
       "min": 33,
-      "m": 2443
+      "m": 2442
     },
     {
       "da": "E008",
@@ -3611,6 +3841,12 @@
     },
     {
       "da": "E008",
+      "a": "ED_01",
+      "min": 8,
+      "m": 576
+    },
+    {
+      "da": "E008",
       "a": "ED_02",
       "min": 5,
       "m": 399
@@ -3656,6 +3892,12 @@
       "a": "E012",
       "min": 10,
       "m": 725
+    },
+    {
+      "da": "E009",
+      "a": "E017",
+      "min": 31,
+      "m": 2351
     },
     {
       "da": "E009",
@@ -3761,6 +4003,12 @@
     },
     {
       "da": "E009",
+      "a": "ED_01",
+      "min": 6,
+      "m": 445
+    },
+    {
+      "da": "E009",
       "a": "ED_02",
       "min": 4,
       "m": 268
@@ -3800,6 +4048,12 @@
       "a": "E012",
       "min": 11,
       "m": 816
+    },
+    {
+      "da": "E010",
+      "a": "E017",
+      "min": 33,
+      "m": 2442
     },
     {
       "da": "E010",
@@ -3893,6 +4147,12 @@
     },
     {
       "da": "E010",
+      "a": "ED_01",
+      "min": 7,
+      "m": 535
+    },
+    {
+      "da": "E010",
       "a": "ED_02",
       "min": 5,
       "m": 359
@@ -3926,6 +4186,12 @@
       "a": "E012",
       "min": 10,
       "m": 750
+    },
+    {
+      "da": "E011",
+      "a": "E017",
+      "min": 32,
+      "m": 2376
     },
     {
       "da": "E011",
@@ -4009,7 +4275,7 @@
       "da": "E011",
       "a": "E043",
       "min": 35,
-      "m": 2607
+      "m": 2606
     },
     {
       "da": "E011",
@@ -4034,6 +4300,12 @@
       "a": "E048",
       "min": 19,
       "m": 1415
+    },
+    {
+      "da": "E011",
+      "a": "ED_01",
+      "min": 6,
+      "m": 459
     },
     {
       "da": "E011",
@@ -4064,6 +4336,12 @@
       "a": "ED_08",
       "min": 33,
       "m": 2452
+    },
+    {
+      "da": "E012",
+      "a": "E017",
+      "min": 29,
+      "m": 2172
     },
     {
       "da": "E012",
@@ -4175,6 +4453,12 @@
     },
     {
       "da": "E012",
+      "a": "ED_01",
+      "min": 8,
+      "m": 572
+    },
+    {
+      "da": "E012",
       "a": "ED_02",
       "min": 11,
       "m": 809
@@ -4205,6 +4489,12 @@
     },
     {
       "da": "E013",
+      "a": "E017",
+      "min": 30,
+      "m": 2281
+    },
+    {
+      "da": "E013",
       "a": "E018",
       "min": 34,
       "m": 2576
@@ -4220,6 +4510,144 @@
       "a": "E038",
       "min": 33,
       "m": 2435
+    },
+    {
+      "da": "E017",
+      "a": "E018",
+      "min": 6,
+      "m": 457
+    },
+    {
+      "da": "E017",
+      "a": "E019",
+      "min": 4,
+      "m": 323
+    },
+    {
+      "da": "E017",
+      "a": "E020",
+      "min": 10,
+      "m": 746
+    },
+    {
+      "da": "E017",
+      "a": "E022",
+      "min": 10,
+      "m": 741
+    },
+    {
+      "da": "E017",
+      "a": "E024",
+      "min": 28,
+      "m": 2080
+    },
+    {
+      "da": "E017",
+      "a": "E025",
+      "min": 25,
+      "m": 1892
+    },
+    {
+      "da": "E017",
+      "a": "E026",
+      "min": 23,
+      "m": 1747
+    },
+    {
+      "da": "E017",
+      "a": "E034",
+      "min": 27,
+      "m": 2042
+    },
+    {
+      "da": "E017",
+      "a": "E035",
+      "min": 26,
+      "m": 1909
+    },
+    {
+      "da": "E017",
+      "a": "E037",
+      "min": 8,
+      "m": 623
+    },
+    {
+      "da": "E017",
+      "a": "E038",
+      "min": 2,
+      "m": 154
+    },
+    {
+      "da": "E017",
+      "a": "E039",
+      "min": 9,
+      "m": 651
+    },
+    {
+      "da": "E017",
+      "a": "E041",
+      "min": 9,
+      "m": 700
+    },
+    {
+      "da": "E017",
+      "a": "E043",
+      "min": 6,
+      "m": 449
+    },
+    {
+      "da": "E017",
+      "a": "E044",
+      "min": 24,
+      "m": 1825
+    },
+    {
+      "da": "E017",
+      "a": "E046",
+      "min": 34,
+      "m": 2546
+    },
+    {
+      "da": "E017",
+      "a": "E047",
+      "min": 35,
+      "m": 2632
+    },
+    {
+      "da": "E017",
+      "a": "E048",
+      "min": 22,
+      "m": 1659
+    },
+    {
+      "da": "E017",
+      "a": "ED_01",
+      "min": 29,
+      "m": 2199
+    },
+    {
+      "da": "E017",
+      "a": "ED_02",
+      "min": 32,
+      "m": 2421
+    },
+    {
+      "da": "E017",
+      "a": "ED_03",
+      "min": 32,
+      "m": 2386
+    },
+    {
+      "da": "E017",
+      "a": "ED_04",
+      "min": 29,
+      "m": 2150
+    },
+    {
+      "da": "E017",
+      "a": "ED_06",
+      "min": 29,
+      "m": 2156
     },
     {
       "da": "E018",
@@ -4273,7 +4701,7 @@
       "da": "E018",
       "a": "E037",
       "min": 9,
-      "m": 702
+      "m": 701
     },
     {
       "da": "E018",
@@ -4322,6 +4750,12 @@
       "a": "E048",
       "min": 20,
       "m": 1505
+    },
+    {
+      "da": "E018",
+      "a": "ED_01",
+      "min": 29,
+      "m": 2155
     },
     {
       "da": "E018",
@@ -4445,6 +4879,12 @@
     },
     {
       "da": "E019",
+      "a": "ED_01",
+      "min": 27,
+      "m": 2038
+    },
+    {
+      "da": "E019",
       "a": "ED_02",
       "min": 31,
       "m": 2341
@@ -4543,7 +4983,7 @@
       "da": "E020",
       "a": "E046",
       "min": 35,
-      "m": 2625
+      "m": 2624
     },
     {
       "da": "E020",
@@ -4556,6 +4996,12 @@
       "a": "E048",
       "min": 19,
       "m": 1399
+    },
+    {
+      "da": "E020",
+      "a": "ED_01",
+      "min": 28,
+      "m": 2108
     },
     {
       "da": "E020",
@@ -4661,6 +5107,12 @@
     },
     {
       "da": "E022",
+      "a": "ED_01",
+      "min": 30,
+      "m": 2237
+    },
+    {
+      "da": "E022",
       "a": "ED_02",
       "min": 34,
       "m": 2540
@@ -4763,6 +5215,12 @@
     },
     {
       "da": "E024",
+      "a": "ED_01",
+      "min": 28,
+      "m": 2117
+    },
+    {
+      "da": "E024",
       "a": "ED_02",
       "min": 32,
       "m": 2419
@@ -4825,7 +5283,7 @@
       "da": "E025",
       "a": "E041",
       "min": 23,
-      "m": 1684
+      "m": 1683
     },
     {
       "da": "E025",
@@ -4856,6 +5314,12 @@
       "a": "E048",
       "min": 11,
       "m": 797
+    },
+    {
+      "da": "E025",
+      "a": "ED_01",
+      "min": 26,
+      "m": 1988
     },
     {
       "da": "E025",
@@ -4949,6 +5413,12 @@
     },
     {
       "da": "E026",
+      "a": "ED_01",
+      "min": 25,
+      "m": 1908
+    },
+    {
+      "da": "E026",
       "a": "ED_02",
       "min": 29,
       "m": 2211
@@ -5039,6 +5509,12 @@
     },
     {
       "da": "E034",
+      "a": "ED_01",
+      "min": 25,
+      "m": 1896
+    },
+    {
+      "da": "E034",
       "a": "ED_02",
       "min": 29,
       "m": 2199
@@ -5111,6 +5587,12 @@
     },
     {
       "da": "E035",
+      "a": "ED_01",
+      "min": 29,
+      "m": 2150
+    },
+    {
+      "da": "E035",
       "a": "ED_02",
       "min": 33,
       "m": 2453
@@ -5161,7 +5643,7 @@
       "da": "E037",
       "a": "E044",
       "min": 23,
-      "m": 1757
+      "m": 1756
     },
     {
       "da": "E037",
@@ -5174,6 +5656,12 @@
       "a": "E048",
       "min": 21,
       "m": 1590
+    },
+    {
+      "da": "E037",
+      "a": "ED_01",
+      "min": 31,
+      "m": 2300
     },
     {
       "da": "E037",
@@ -5191,7 +5679,7 @@
       "da": "E037",
       "a": "ED_04",
       "min": 31,
-      "m": 2332
+      "m": 2331
     },
     {
       "da": "E037",
@@ -5228,6 +5716,12 @@
       "a": "E048",
       "min": 23,
       "m": 1703
+    },
+    {
+      "da": "E038",
+      "a": "ED_01",
+      "min": 31,
+      "m": 2353
     },
     {
       "da": "E038",
@@ -5285,6 +5779,12 @@
     },
     {
       "da": "E039",
+      "a": "ED_01",
+      "min": 31,
+      "m": 2327
+    },
+    {
+      "da": "E039",
       "a": "ED_02",
       "min": 35,
       "m": 2630
@@ -5333,9 +5833,15 @@
     },
     {
       "da": "E041",
+      "a": "ED_01",
+      "min": 29,
+      "m": 2160
+    },
+    {
+      "da": "E041",
       "a": "ED_02",
       "min": 33,
-      "m": 2463
+      "m": 2462
     },
     {
       "da": "E041",
@@ -5369,6 +5875,12 @@
     },
     {
       "da": "E043",
+      "a": "ED_01",
+      "min": 33,
+      "m": 2448
+    },
+    {
+      "da": "E043",
       "a": "ED_04",
       "min": 33,
       "m": 2480
@@ -5396,6 +5908,12 @@
       "a": "E048",
       "min": 9,
       "m": 659
+    },
+    {
+      "da": "E044",
+      "a": "ED_01",
+      "min": 25,
+      "m": 1850
     },
     {
       "da": "E044",
@@ -5435,6 +5953,12 @@
     },
     {
       "da": "E046",
+      "a": "ED_01",
+      "min": 8,
+      "m": 626
+    },
+    {
+      "da": "E046",
       "a": "ED_02",
       "min": 8,
       "m": 592
@@ -5471,6 +5995,12 @@
     },
     {
       "da": "E047",
+      "a": "ED_01",
+      "min": 10,
+      "m": 784
+    },
+    {
+      "da": "E047",
       "a": "ED_02",
       "min": 10,
       "m": 761
@@ -5495,6 +6025,12 @@
     },
     {
       "da": "E048",
+      "a": "ED_01",
+      "min": 17,
+      "m": 1265
+    },
+    {
+      "da": "E048",
       "a": "ED_02",
       "min": 21,
       "m": 1568
@@ -5516,6 +6052,36 @@
       "a": "ED_06",
       "min": 17,
       "m": 1304
+    },
+    {
+      "da": "ED_01",
+      "a": "ED_02",
+      "min": 6,
+      "m": 449
+    },
+    {
+      "da": "ED_01",
+      "a": "ED_03",
+      "min": 6,
+      "m": 414
+    },
+    {
+      "da": "ED_01",
+      "a": "ED_04",
+      "min": 4,
+      "m": 263
+    },
+    {
+      "da": "ED_01",
+      "a": "ED_06",
+      "min": 4,
+      "m": 269
+    },
+    {
+      "da": "ED_01",
+      "a": "ED_08",
+      "min": 35,
+      "m": 2634
     },
     {
       "da": "ED_02",
@@ -5578,5 +6144,5 @@
       "m": 2609
     }
   ],
-  "fraSediFonte": "fossgis-20261123"
+  "fraSediFonte": "fossgis-20261202"
 }

@@ -63,8 +63,8 @@
     },
     "sedi": {
       "file": "sedi.json",
-      "sha256": "c3f799c4f1914bc90b2b3c659bd8132d825f9bc2890a9273cc10924151fe2de3",
-      "generato": "2026-11-23"
+      "sha256": "f19ec92aa54f263cb96e7f1129b0c054ce100fa7ac1f0968c648239a48e5dcc4",
+      "generato": "2026-12-02"
     },
     "piante": {
       "file": "piante.json",
