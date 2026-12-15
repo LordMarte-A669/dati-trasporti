@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generato": "2026-11-23",
+  "generato": "2026-12-15",
   "stazioni": [
     {
       "stop_id": "fal:S02110",
@@ -3696,6 +3696,20 @@
         "rfi": 2096,
         "eticket": null,
         "nap": "830007810"
+      }
+    },
+    {
+      "stop_id": "rfi:S07813",
+      "nome": "FRANCAVILLA AL MARE",
+      "lat": 42.42061,
+      "lon": 14.28807,
+      "rete": "rfi",
+      "x_codici": {
+        "vt": "S07813",
+        "lefrecce": "830007813",
+        "rfi": 1367,
+        "eticket": null,
+        "nap": "830007813"
       }
     },
     {
