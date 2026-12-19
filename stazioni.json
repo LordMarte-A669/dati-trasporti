@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generato": "2026-12-15",
+  "generato": "2026-12-19",
   "stazioni": [
     {
       "stop_id": "fal:S02110",
@@ -2327,6 +2327,20 @@
       }
     },
     {
+      "stop_id": "fnb:nap-2400_Rete_FNB",
+      "nome": "Andria Nord",
+      "lat": 41.23841,
+      "lon": 16.2905,
+      "rete": "fnb",
+      "x_codici": {
+        "vt": null,
+        "lefrecce": null,
+        "rfi": null,
+        "eticket": null,
+        "nap": "2400_Rete_FNB"
+      }
+    },
+    {
       "stop_id": "fse:S11653",
       "nome": "S.CESARIO DI LECCE",
       "lat": 40.30409,
@@ -3685,6 +3699,20 @@
       }
     },
     {
+      "stop_id": "rfi:S05066",
+      "nome": "CESENA",
+      "lat": 44.14535,
+      "lon": 12.24965,
+      "rete": "rfi",
+      "x_codici": {
+        "vt": "S05066",
+        "lefrecce": "830005066",
+        "rfi": 1077,
+        "eticket": null,
+        "nap": "830005066"
+      }
+    },
+    {
       "stop_id": "rfi:S07810",
       "nome": "PESCARA",
       "lat": 42.46713,
@@ -3724,6 +3752,20 @@
         "rfi": 1814,
         "eticket": null,
         "nap": "830007825"
+      }
+    },
+    {
+      "stop_id": "rfi:S07827",
+      "nome": "VASTO S.SALVO",
+      "lat": 42.0802,
+      "lon": 14.73956,
+      "rete": "rfi",
+      "x_codici": {
+        "vt": "S07827",
+        "lefrecce": "830007827",
+        "rfi": 2998,
+        "eticket": null,
+        "nap": "830007827"
       }
     },
     {

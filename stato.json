@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "generato": "2026-12-19T14:11:22Z",
+  "operatori": {
+    "TI": {
+      "nome": "Trenitalia",
+      "pienoAl": "2027-06-12",
+      "bloccato": false
+    },
+    "FNB": {
+      "nome": "Ferrotramviaria",
+      "pienoAl": "2027-12-31",
+      "bloccato": false
+    },
+    "FAL": {
+      "nome": "FAL",
+      "pienoAl": "2026-12-31",
+      "bloccato": false
+    },
+    "FDG": {
+      "nome": "Ferrovie del Gargano",
+      "pienoAl": "2027-06-12",
+      "bloccato": false
+    }
+  }
+}
