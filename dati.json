@@ -70,6 +70,11 @@
       "file": "piante.json",
       "sha256": "4f1a0b984b2120b9ebd9221324af5d36d8a6885e8756bf56bf6ab677a4418701",
       "generato": "2026-12-20"
+    },
+    "polibaCalendario": {
+      "file": "poliba-calendario.json",
+      "sha256": "e337f2e0fa56984ea2c267aa085ed542e40032db7e54faaadde7eb2b6e1bad02",
+      "generato": "2026-11-15"
     }
   }
 }
