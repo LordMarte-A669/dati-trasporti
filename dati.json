@@ -68,8 +68,8 @@
     },
     "piante": {
       "file": "piante.json",
-      "sha256": "4f1a0b984b2120b9ebd9221324af5d36d8a6885e8756bf56bf6ab677a4418701",
-      "generato": "2026-12-20"
+      "sha256": "0cd4d8f8bdbe5471ee00e72d70e925be37bcb31590a06ce880e48beb3f398be7",
+      "generato": "2026-12-23"
     },
     "polibaCalendario": {
       "file": "poliba-calendario.json",
