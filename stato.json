@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generato": "2026-12-21T20:23:01Z",
+  "generato": "2026-12-24T17:28:46Z",
   "operatori": {
     "TI": {
       "nome": "Trenitalia",
@@ -14,7 +14,7 @@
     },
     "FAL": {
       "nome": "FAL",
-      "pienoAl": "2026-12-31",
+      "pienoAl": "2027-02-27",
       "bloccato": false
     },
     "FDG": {

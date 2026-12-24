@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "versione": "2026-12-19T14:11:22Z",
+  "versione": "2026-12-24T17:28:46Z",
   "operatori": {
     "TI": {
       "file": "treni-TI.json",
@@ -31,15 +31,16 @@
     "FAL": {
       "file": "treni-FAL.json",
       "validoDal": "2026-09-07",
-      "validoAl": "2026-12-31",
-      "sha256": "f6347eff1059e1dc9dc93f4d8d9c8e4436426db5b117ffa557e7bd4252c766c4",
+      "validoAl": "2027-02-27",
+      "sha256": "74c60f3c2745c24b5a2fc5692ee90b9c5cef6560dc366b05fe829e0ad18cebd6",
       "corse": 412,
-      "tipico": 371,
+      "tipico": 230,
       "versioneFonte": "2026-09-07T00:00:00+02:00",
       "doppie": 2,
       "asset": [
         "305982"
-      ]
+      ],
+      "prorogaAl": "2027-02-28"
     },
     "FDG": {
       "file": "treni-FDG.json",
