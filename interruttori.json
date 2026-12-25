@@ -7,9 +7,7 @@
     "eticket_fal": true
   },
   "funzioni": {
-    "treni": true,
     "avvisi_treni": true,
-    "cambi_orario": true,
-    "scioperi": true
+    "cambi_orario": true
   }
 }
