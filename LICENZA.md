@@ -7,7 +7,9 @@ Questi file raccolgono orari di treni a scopo informativo.
   Livello 1» del Punto di Accesso Nazionale (NAP) alla mobilità multimodale, licenza
   [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.it) (licenza di default della Regione,
   confermata dal Dipartimento Transizione Digitale il 26/11/2026). Modifiche: convertiti da NeTEx a JSON,
-  ritagliati sulle corse e le fermate utili, compressi.
+  ritagliati sulle corse e le fermate utili, compressi. In `treni-FAL.json` gli orari superati o mancanti nel dataset
+  sono corretti con quelli pubblicati da FAL (PDF dei treni e dei bus su `https://ferrovieappulolucane.it/tratta/orari/`),
+  e il servizio dopo il 31/12/2026 è una proroga fatta da Sciamn.
 - **Orari di Trenitalia** (`treni-TI.json`): dataset «Trenitalia NeTEx Livello 1» del NAP, pubblicato
   dall'operatore ai sensi del Regolamento delegato (UE) 2017/1926. Restano di Trenitalia; licenza non
   dichiarata nei metadati, in attesa di conferma.

@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "versione": "2026-12-26T19:47:48Z",
+  "versione": "2026-12-28T21:37:32Z",
   "operatori": {
     "TI": {
       "file": "treni-TI.json",
-      "validoDal": "2026-12-19",
+      "validoDal": "2026-12-31",
       "validoAl": "2027-06-12",
-      "sha256": "2a9cf1e0f76e0702c7e39de3a5f4aa4e9d0c128b620c2a7c2874b6019d0eb562",
-      "corse": 1984,
-      "tipico": 876,
-      "versioneFonte": "2026-12-18T10:54:16Z",
+      "sha256": "0656435f0614be1274008f159e855a1e013bacbba99c66aa10ac8744d6a6489e",
+      "corse": 2018,
+      "tipico": 865,
+      "versioneFonte": "2026-12-28T08:56:05Z",
       "doppie": 4,
       "asset": [
         "1080596"
@@ -32,9 +32,9 @@
       "file": "treni-FAL.json",
       "validoDal": "2026-09-07",
       "validoAl": "2027-02-28",
-      "sha256": "1372cc35024bcdcdd19f0e54c6f94726b2db519771c2ac0a5bc9852208ac7dae",
-      "corse": 385,
-      "tipico": 298,
+      "sha256": "23f1687029acb8ef09a2f782dd8a8b62d58c29ba9a4ff7cf4f2b2b3116448bfd",
+      "corse": 398,
+      "tipico": 305,
       "versioneFonte": "2026-09-07T00:00:00+02:00",
       "doppie": 1,
       "asset": [
@@ -60,8 +60,8 @@
   "anagrafi": {
     "stazioni": {
       "file": "stazioni.json",
-      "sha256": "e013ebd5475fbbd1dc7938b5224f9d77e8157d4e08641795237872092236b2db",
-      "generato": "2026-12-19"
+      "sha256": "69295f15dcc8c32c897c319f2184b02e79e3247da925bb6e8ee36c2b0b477653",
+      "generato": "2026-12-28"
     },
     "sedi": {
       "file": "sedi.json",
